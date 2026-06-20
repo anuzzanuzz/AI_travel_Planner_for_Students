@@ -1,0 +1,16 @@
+{
+  "name": "ai-travel-planner",
+  "version": "1.0.0",
+  "description": "AI-powered travel planning application for students",
+  "scripts": {
+    "dev": "cd ai-travel-planner/frontend && npm run dev",
+    "backend": "cd ai-travel-planner/backend && python app.py",
+    "install-all": "npm install && cd ai-travel-planner/frontend && npm install && cd ../backend && pip install -r requirements.txt",
+    "build": "cd ai-travel-planner/frontend && npm run build"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^5.0.0"
+  }
+}
